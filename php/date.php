@@ -4,7 +4,7 @@ $iso = 'Y-m-d\TH:i:s.v';
 $today = new DateTime("today");
 
 $currentDate = array(
-			$today->modify('-6 week')->format($iso),
+			$today->modify('-6 week -1 day')->format($iso),
 			$today->modify('+1 week')->format($iso),
 			$today->modify('+1 week')->format($iso),
 			$today->modify('+1 week')->format($iso),
@@ -18,7 +18,7 @@ $toDate = $currentDate[6];
 $today = new DateTime("today");
 
 $previousDate = array(
-			$today->modify('-6 week -1 year')->format($iso),
+			$today->modify('-6 week -1 day -1 year')->format($iso),
 			$today->modify('+1 week')->format($iso),
 			$today->modify('+1 week')->format($iso),
 			$today->modify('+1 week')->format($iso),
