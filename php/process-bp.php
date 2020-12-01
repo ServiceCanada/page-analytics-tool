@@ -3,7 +3,6 @@ ini_set('display_errors', 1);
 require_once('mongodb_update.php');
 require_once('mongodb_get.php');
 require_once('lib/simple_html_dom.php');
-require_once(__DIR__ . '/lib/country_en-fr.php');
 $d = json_decode(file_get_contents('php://input'));
 
 $date = $d->dates;
